@@ -1,162 +1,30 @@
-<!-- ================= HERO & VISION ================= -->
+# Mubeen Amjad — Full-Stack & AI Engineer
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="45" />
-  <br/>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&weight=800&size=36&pause=1000&color=58A6FF&center=true&vCenter=true&width=1000&lines=ARCHITECTING+AUTONOMOUS+INTELLIGENCE;MUBEEN+AMJAD+%F0%9F%91%8B;AGENTIC+AI+ENGINEER+%F0%9F%A4%96;FULL-STACK+SYSTEM+ARCHITECT+%F0%9F%92%BB;I+Build+Software+That+Thinks+%26+Evolves" />
-  
-  <p align="center">
-    <a href="https://linkedin.com/in/mubeenamjad205">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-    </a>
-    <a href="mailto:mianmubeen205@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-    </a>
-    <a href="https://mubeen-amjad-portfolio.vercel.app/">
-      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-    </a>
-  </p>
-</div>
+I build SaaS products end to end with **Next.js, Node.js and Python**, and ship AI features people actually use: **RAG, agents and speech-to-text**.
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=120&section=header&text=AGENTIC%20AI%20%E2%80%A2%20FULL-STACK%20%E2%80%A2%20SYSTEMS&fontSize=20&fontAlignY=35&fontColor=58A6FF"/>
-</div>
+🌍 Open to remote Full-Stack & GenAI roles — startups and small product teams in the EU, UK, UAE, Australia and Canada. I work any hours, in your timezone.
+🔗 Portfolio: https://mubeen.ddns.net · LinkedIn: https://www.linkedin.com/in/mubeenamjad205
 
-<br/>
+## Things I've shipped
 
-<!-- ================= THE VALUE PROPOSITION ================= -->
+- **CutPro** — browser video editor for short-form creators. Roman Urdu captions (custom transcription + transliteration pipeline, Rust/WASM fallback), AI editing assistant on the OpenAI Agents SDK (39 browser tools, one undo per AI turn), one-press auto-edit, Stripe credit billing.
+- **Elite Fusion Trading** — fintech platform & CRM for forex, crypto and commodities: trader portal (deposits, KYC, 2FA, copy trading), agent/admin back office, role-based access. React, Node.js/Express, Prisma, PostgreSQL, WebSockets.
+- **Citywide Travels** — live UK airport-taxi booking business: instant quotes, online booking and payments, driver portal. Next.js, TypeScript, MongoDB, Stripe, AWS.
+- **AI Portfolio with Talking Avatar** — self-hosted Next.js platform with a RAG chatbot, streaming AI agents and a talking 3D avatar. OpenAI Agents SDK, Socket.IO, Three.js, MongoDB, Docker.
+- **Siftwise** — autonomous affiliate content engine run from a Telegram bot: finds products, writes platform-native posts, renders media, publishes to Pinterest/Instagram/Facebook.
+- **Job Portal with AI Resume Review** — job board where uploaded résumés are parsed and reviewed by an AI pipeline. Next.js, LangChain, LangGraph, Gemini API, Prisma.
 
-<table align="center">
-  <tr>
-    <td width="55%" valign="top">
+## Stack
 
-## 🧠 The Mission
-> *"Moving beyond static automation toward dynamic, self-evolving intelligence."*
+**Frontend:** React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, Three.js
+**Backend:** Node.js, Express, FastAPI, GraphQL, Socket.IO, WebRTC
+**AI:** OpenAI Agents SDK, RAG, LangChain, LangGraph, Gemini API, Whisper, AssemblyAI
+**Data:** MongoDB, PostgreSQL, Prisma, Supabase
+**Payments & commerce:** Stripe, Paddle, Shopify
+**DevOps & automation:** Docker, PM2, GitHub Actions, AWS, Cloudflare, n8n, Playwright, Telegram Bots, Tauri
 
-I specialize in the intersection of **Generative AI** and **Production-Grade Engineering**. My work focuses on building "Agentic Ecosystems"—systems where AI doesn't just respond to prompts, but executes complex, multi-step workflows autonomously.
+## How I work
 
-### 💎 Key Expertise
-- **Agentic Orchestration:** Designing multi-agent systems using LangGraph, CrewAI, and custom frameworks.
-- **Enterprise RAG:** High-performance retrieval systems with semantic search and vector optimization.
-- **Scalable Architecture:** Building the "Body" (MERN/Next.js) to support the "Brain" (LLMs/Agents).
-- **Production AI:** Moving models from research to high-availability production environments.
+I like owning a feature from UI to deployment, including the AI part and the billing. If you're a startup that needs that, I'm happy to start with a small scoped demo or a short paid trial on a real problem.
 
-</td>
-
-<td width="45%" align="center">
-  <img src="https://media.giphy.com/media/3o7TKSjP87Gf7B6tB6/giphy.gif" width="100%" style="border-radius: 12px;"/> 
-  <br/>
-  <img src="https://github-profile-trophy.vercel.app/?username=MubeenAmjad205&theme=radical&margin-w=8&no-bg=true&no-frame=true&column=3"/>
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ================= THE INTELLIGENCE STACK ================= -->
-
-<h2 align="center">🛠️ The Intelligence Stack</h2>
-
-<div align="center">
-  <table align="center">
-    <tr>
-      <td align="center" width="200">
-        <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&theme=dark" /><br/>
-        <b>Core Intelligence</b><br/>
-        <sub>AI / DL / CV</sub>
-      </td>
-      <td align="center" width="200">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,go&theme=dark" /><br/>
-        <b>Agentic Backend</b><br/>
-        <sub>APIs / Microservices</sub>
-      </td>
-      <td align="center" width="200">
-        <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,tailwind&theme=dark" /><br/>
-        <b>Modern Interface</b><br/>
-        <sub>UX / Performance</sub>
-      </td>
-      <td align="center" width="200">
-        <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git&theme=dark" /><br/>
-        <b>Infrastructure</b><br/>
-        <sub>Cloud / DevOps</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br/>
-
-<!-- ================= PERSUASIVE PRINCIPLES ================= -->
-
-<h2 align="center">⚡ Architectural Principles</h2>
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center">
-      <h3>🧩 Modular</h3>
-      <p>Decoupled systems for <br/> seamless evolution.</p>
-    </td>
-    <td align="center">
-      <h3>📈 Scalable</h3>
-      <p>Built to handle growth <br/> without breaking.</p>
-    </td>
-    <td align="center">
-      <h3>🛡️ Robust</h3>
-      <p>Type-safe, tested, <br/> and reliable logic.</p>
-    </td>
-    <td align="center">
-      <h3>🤖 Autonomous</h3>
-      <p>AI that reasons and <br/> acts independently.</p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ================= LIVE ACTIVITY ================= -->
-
-<h2 align="center">📊 Global Impact & Activity</h2>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MubeenAmjad205&show_icons=true&theme=radical&count_private=true&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MubeenAmjad205&layout=compact&theme=radical&hide_border=true" height="180" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MubeenAmjad205&theme=radical&hide_border=true&area=true"/>
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/MubeenAmjad205/mubeenamjad205/output/github-contribution-grid-snake-dark.svg" width="85%"/>
-</div>
-
-<br/>
-
-<!-- ================= CALL TO ACTION ================= -->
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="90%" />
-</div>
-
-<div align="center">
-  <h2>🤝 Let's Build the Future of Intelligence</h2>
-  <p>Currently open to high-impact collaborations in **AI Agentic Workflows** and **Next-Gen Full-Stack Systems**.</p>
-  
-  <br/>
-  
-  <a href="mailto:mianmubeen205@gmail.com">
-    <img src="https://img.shields.io/badge/START%20A%20CONVERSATION-58A6FF?style=for-the-badge&labelColor=000000" />
-  </a>
-  
-  <br/><br/>
-  
-  <img src="https://visitcount.itsvg.in/api?id=MubeenAmjad205&icon=5&color=6"/>
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer"/>
-</div>
-
-<div align="center">
-  <p><i>"Code is the medium. Intelligence is the goal."</i></p>
-  <img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="100" style="opacity: 0.5;"/>
-</div>
-
+📫 Reach me via my portfolio: https://mubeen.ddns.net
